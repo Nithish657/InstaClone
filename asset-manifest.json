@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/instaclone/static/css/main.789e2538.css",
+    "main.js": "/instaclone/static/js/main.dc792d29.js",
+    "index.html": "/instaclone/index.html",
+    "main.789e2538.css.map": "/instaclone/static/css/main.789e2538.css.map",
+    "main.dc792d29.js.map": "/instaclone/static/js/main.dc792d29.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.789e2538.css",
+    "static/js/main.dc792d29.js"
+  ]
+}
